@@ -1,20 +1,23 @@
-<a href="https://www.canva.com/design/DAF5xopJQYo/R-YwXKsj8iaOTJ6hXm_UGw/view?utm_content=DAF5xopJQYo&utm_campaign=designshare&utm_medium=link&utm_source=editor#1">
-   <img src="https://github.com/lucasoal/ipg_sm-UnityCockroachesInvaders/assets/69632369/e27e21b7-be58-43b2-b644-3499e24557fb" style="display:block; margin:auto; border-radius:10px;">
-</a>
+<img src="game_imgs/banner.png" align="center" style="display:block; margin:auto; border-radius:10px;">
+
+
+
 
 <br>
-
-[<img src="https://img.youtube.com/vi/6dZ6RiUiFos/maxresdefault.jpg" width="33%" Title="Java">](https://youtube.com/watch?v=6dZ6RiUiFos)
-
 
 **Cockroaches Invaders** is a 2D/23 physics-based game developed as part of the **Multimedia Systems** course assessment, 2023/2024, at Ins**tituto Politécnico da Guarda**.  
  
 The goal is to annihilate giant cockroaches without allowing them to cross your defense line or hit you.
 
 
+<a href="https://www.canva.com/design/DAF5xopJQYo/R-YwXKsj8iaOTJ6hXm_UGw/view?utm_content=DAF5xopJQYo">
+   <img src="https://github.com/lucasoal/ipg_sm-UnityCockroachesInvaders/assets/69632369/e27e21b7-be58-43b2-b644-3499e24557fb" height="250px" style="display:block; margin:auto; border-radius:10px;">
+</a>
+
 ## GAMEPLAY
 
-### [🎥 *Video*](https://www.canva.com/design/DAF5xopJQYo/R-YwXKsj8iaOTJ6hXm_UGw/view?utm_content=DAF5xopJQYo&utm_campaign=designshare&utm_medium=link&utm_source=editor#10)
+[<img src="https://img.youtube.com/vi/6dZ6RiUiFos/maxresdefault.jpg" height="250px" Title="Java">](https://youtube.com/watch?v=6dZ6RiUiFos)
+
 
 **BUTTONS AND KEYS**
 - `W` - Up
